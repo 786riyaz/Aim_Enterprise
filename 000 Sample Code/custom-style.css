@@ -1,0 +1,64 @@
+@font-face {
+  font-family: LeagueSpartan;
+  src: url("../fonts/LeagueSpartan/LeagueSpartan-SemiBold.ttf");
+  font-weight: 600;
+}
+@font-face {
+  font-family: Lora;
+  src: url("../fonts/Lora/Lora-Regular.ttf");
+  font-weight: 500;
+}
+.beautician-container
+{
+  text-align: right;
+}
+.beautician-intro__area-content
+{
+  text-align: right;
+  
+}
+h1,h2,h3,h4,h5
+{
+  font-family: "LeagueSpartan";
+}
+body
+{
+  font-family: "Lora";
+}
+.video-area video
+{
+  width: 100%;
+}
+.footer-sfluence__btm
+{
+  justify-content: center;
+}
+
+
+@media screen and (max-width:540px) {
+  .film__gallery
+  {
+    margin-top: 150px;
+  }
+  .header__logo-4
+  {
+    max-width: 120px;
+  }
+  .footer-sfluence__menu
+  {
+    margin-top: 50px;
+  }
+  .sfluence-inab__history-bottom, .sfluence-follow-wrap
+  {
+    margin-left: 2rem;
+  }
+  .sfluence-inab__history-disc p
+  {
+    opacity: .7;
+  }
+}
+
+.sfluence-service__item p
+{
+    text-align: justify !important;
+}
